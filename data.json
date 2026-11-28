@@ -20239,5 +20239,26 @@
       "https://lh3.googleusercontent.com/d/18OpKh5GCDhLPdaXPKpe3rwGDC-Rs-Kyi=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1PPaPioqE3X8Nnr6AOaMhRafZJygnPn0F/preview"
+  },
+  {
+    "shortcode": "DgSOQbPNGPp",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgSOQbPNGPp/?evlk=MTEzZzVmN3d0amZmMQ==",
+    "date": "2026년 11월 28일 오후 10:33",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "ai.antenna.kr",
+    "caption": "CGV·올리브영·당근, 클로드가 대신 다 봐요\n\n🎬 'k-skill'은 한국 사이트를 조회하는 클로드 스킬 134개예요.\n・ 영화관 시간표·남은 자리\n・ 올리브영 매장 재고\n・ 당근 우리 동네 중고 매물(싼 순)\n\n설치: 클로드 코드 /plugin marketplace add NomaDamas/k-skill → /plugin install k-skill@k-skill\n쓰는 법: ① 말로 묻기 ② 스킬이 알아서 켜짐 ③ 섞어 물어도 됨\n\n📩 자세한 정리가 필요하면 아무 댓글이나 남겨 주세요\n\n—\n원본: github.com/NomaDamas/k-skill (MIT) ★8,504(11/25) · 조회 hmmhmmhm/daiso-mcp · 직접 돌림\n\n#클로드코드 #클로드스킬",
+    "localImages": [
+      "images/DgSOQbPNGPp_1.jpg"
+    ],
+    "localVideo": "videos/DgSOQbPNGPp.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1-rnDl-dxwpqVBRvYsdRHVb3MsGrTK-V1=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1oymxdiPoCW0Soc0eHot2CB2Tk3AazFSF/preview"
   }
 ]
