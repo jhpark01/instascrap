@@ -20218,5 +20218,26 @@
       "https://lh3.googleusercontent.com/d/107zCnoH15Faa6kAropHw3FPlb9wfD4LJ=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1S_bgNxswORCwjxYGWGA1SQMNWojvGLkR/preview"
+  },
+  {
+    "shortcode": "DgRBe_DI170",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgRBe_DI170/?knvt=NXE1c21hNzI1ejA5",
+    "date": "2026년 11월 28일 오후 10:32",
+    "imgIndex": 1,
+    "memo": "#보안",
+    "user": "sajo4077@gmail.com",
+    "owner": "tamcast.dev",
+    "caption": "로그아웃 버튼을 눌렀는데 토큰은 아직 살아 있습니다 — 서버가 로그아웃을 모르기 때문이에요 👇 (1/2편)\n\nJWT는 서버가 상태를 안 갖는 게 장점인데, 그 장점이 그대로 약점이 됩니다. 세션이면 저장소에서 지우면 끝이지만, 토큰은 지울 곳이 없어요. 권한을 내려도 옛 토큰은 여전히 관리자입니다.\n\n1편에서는 액세스 토큰 수명을 5~15분으로 짧게 가져가고 재발급 토큰으로 새로 받는 방식, 그리고 즉시 차단이 필요할 때 쓰는 차단 목록(Redis TTL)을 다룹니다.\n\n🔗 전체 에피소드·퀴즈·면접 카드는 프로필 링크(tamcast.vercel.app)에서!\n\n💬 추가로 궁금하신 주제는 뭔가요? 댓글로 남겨주시면 바로 추가해 드립니다!\n\n#개발자 #백엔드개발자 #기술면접 #JWT #인증 #보안 #토큰 #SpringSecurity #서버개발자 #개발자취업 #이직준비 #CS면접",
+    "localImages": [
+      "images/DgRBe_DI170_1.jpg"
+    ],
+    "localVideo": "videos/DgRBe_DI170.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/18OpKh5GCDhLPdaXPKpe3rwGDC-Rs-Kyi=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1PPaPioqE3X8Nnr6AOaMhRafZJygnPn0F/preview"
   }
 ]
