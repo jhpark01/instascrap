@@ -20355,5 +20355,26 @@
       "https://lh3.googleusercontent.com/d/103TD010LcpbfWBx63_-NolndS62fmGAf=w1000"
     ],
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DgFdJAsNfjY",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgFdJAsNfjY/?jplx=dDlybjQ3aHF6NHA2",
+    "date": "2026년 11월 29일 오후 9:48",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "ai.antenna.kr",
+    "caption": "클로드가 프로그램 100개를 혼자 깔고 돌려요 🎛️\n\n’CLI-Anything‘은 프로그램을 클로드 코드가 칠 수 있는 명령어로 바꿔 주는 무료 오픈소스예요.\n\n・ CLI-Hub — 무료 오피스 등 100개 넘게\n・ /cli-anything — 없는 건 새로 만듦\n\n설치: npx skills add HKUDS/CLI-Anything --skill cli-hub-meta-skill\n쓰는 법: ① 프로그램 설치 ② ”CLI-Hub에서 맞는 거 찾아서 ○○ 해 줘“\n\n📩 자세한 정리가 필요하면 아무 댓글이나 남겨 주세요\n—\n원본: github.com/HKUDS/CLI-Anything (Apache-2.0) ★60,541(11/20 기준)\n#클로드코드 #CLIAnything #AI자동화 #오픈소스",
+    "localImages": [
+      "images/DgFdJAsNfjY_1.jpg"
+    ],
+    "localVideo": "videos/DgFdJAsNfjY.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1RIQsOdR8Myc4pxDZP0yOwFSy0MCUhKmP=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1Z5Ic1topKnoic22QFGtbQc2PS_C7-wxF/preview"
   }
 ]
