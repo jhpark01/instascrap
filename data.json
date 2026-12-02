@@ -20628,5 +20628,44 @@
       "https://lh3.googleusercontent.com/d/13yHax4HaOg1RkmPv1vXwVzSN-lFlBZ5q=w1000"
     ],
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DgXNL8Iirya",
+    "kind": "post",
+    "url": "https://www.instagram.com/p/DgXNL8Iirya/?img_index=5&bqrl=YWp0NjFldXRpNXJt",
+    "date": "2026년 12월 2일 오후 3:14",
+    "imgIndex": 5,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "engineer.max.ai",
+    "caption": "클로드에 유튜브 링크를 주면 영상 내용을 못 읽는다는 답이 와요. 유튜브 페이지에 들어가지 못해서 영상 속 말을 가져오지 못하거든요.\n\nVidWords는 영상 속 말을 시간 표시가 붙은 글로 바꿔 클로드에게 건네주는 서비스예요. 카드 등록 없이 매달 25번 무료예요. 클로드 커넥터에 주소 한 줄만 넣으면 돼요.\n\n1. 긴 강의 요점만 뽑기\n2. 듣고 싶은 부분이 몇 분에 나오는지 찾기\n3. 영어 영상을 한국어로 정리하기\n\n챗GPT에도 같은 주소로 연결돼요.\n\n유튜브 자막 연결 가이드는 프로필 링크 자료실에 정리해 뒀어요. 나중에 따라 해 보시려면 저장해 두세요.\n\nSource: vidwords.com / support.claude.com\n\n#클로드 #유튜브요약 #챗GPT #AI활용 #Claude",
+    "localImages": [
+      "images/DgXNL8Iirya_1.jpg",
+      "images/DgXNL8Iirya_2.jpg",
+      "images/DgXNL8Iirya_3.jpg",
+      "images/DgXNL8Iirya_4.jpg",
+      "images/DgXNL8Iirya_5.jpg",
+      "images/DgXNL8Iirya_6.jpg",
+      "images/DgXNL8Iirya_7.jpg",
+      "images/DgXNL8Iirya_8.jpg",
+      "images/DgXNL8Iirya_9.jpg",
+      "images/DgXNL8Iirya_10.jpg"
+    ],
+    "localVideo": "videos/DgXNL8Iirya.mp4",
+    "videoChecked": true,
+    "isVideo": false,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1Jwc4ayuovWIqeZVgYjmxwF1a5otnHAB0=w1000",
+      "https://lh3.googleusercontent.com/d/1_GiRsN6mPD8SszTLvs9Uvu_qHMUQGFg9=w1000",
+      "https://lh3.googleusercontent.com/d/1C6Uf-rL98B-UtppRAkRB5OL6CxnR700o=w1000",
+      "https://lh3.googleusercontent.com/d/1yFnZ1kdliZwKJOa9WbrbDgbK7krWZUcB=w1000",
+      "https://lh3.googleusercontent.com/d/1OqhzIuHv3W-SPl3uaWnMd7MiFHtCsQAv=w1000",
+      "https://lh3.googleusercontent.com/d/1mmLQuBLPjmSFGvNg7eJvy0gEPWXts7Da=w1000",
+      "https://lh3.googleusercontent.com/d/1eCoh8Obi19xCSsonLaPjQMUO-x_GRH1x=w1000",
+      "https://lh3.googleusercontent.com/d/1tblVWCZC8MkyAY3ApMDepv2K9hS7sAqN=w1000",
+      "https://lh3.googleusercontent.com/d/1_zQiQfJaoj7VqHHqLfUbt1Ke3zAAeU_Z=w1000",
+      "https://lh3.googleusercontent.com/d/1ZWyPSwid2m1eU6PMknfzyuoA0pE7G_J1=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1CuPMeCuaHU8ciXAf9bANgMC9lUZfYdRh/preview"
   }
 ]
