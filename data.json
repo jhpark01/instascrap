@@ -20835,5 +20835,26 @@
       "https://lh3.googleusercontent.com/d/1kQi3c0SyD9wNOIq4M_QtGnIQUnuGBwtc=w1000"
     ],
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DgeA789gnF2",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgeA789gnF2/?lqvp=MXQzbnY0Y2w0ZHR0Yg==",
+    "date": "2026년 12월 4일 오전 12:09",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "git_jandi",
+    "caption": "오늘 깃허브에서 제일 뜨거운 AI 도구 TOP5, 1위는 별 33만 개\n\n2026년 12월 3일 깃허브 트렌딩 기준, 지금 가장 뜨거운 AI 개발 도구 5개를 정리했습니다. (보안 공격용 도구는 제외)\n\n5위 Firecrawl — 웹사이트를 AI가 읽기 좋은 데이터로 (오늘 ★+839)\nhttps://github.com/firecrawl/firecrawl\n4위 Cursor 공식 플러그인 — Gmail·Google Docs·GitHub 등 (오늘 ★+232)\nhttps://github.com/cursor/plugins\n3위 MiniMind — 64M 초소형 LLM을 처음부터 직접 학습 (오늘 ★+557)\nhttps://github.com/jingyaogong/minimind\n※ 2시간·약 3위안은 README 기준(RTX 3090 1장, SFT 1에폭)\n2위 CLI-Anything — 프로그램을 AI 에이전트용 명령어로 (오늘 ★+577)\nhttps://github.com/HKUDS/CLI-Anything\n1위 Superpowers — AI 코딩 에이전트에 개발 순서를 통째로 (오늘 ★+973, 누적 33만)\nhttps://github.com/obra/superpowers\n\n매일 뜨는 깃허브 소식, 놓치기 싫다면 구독 꼭 눌러 주세요!\n\n※ 영상 속 장면은 AI로 제작했습니다.\n\n#깃잔디 #깃허브 #AI도구 #오픈소스",
+    "localImages": [
+      "images/DgeA789gnF2_1.jpg"
+    ],
+    "localVideo": "videos/DgeA789gnF2.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1HsXGMtAk7cILjl-olNNVdth9ysID4Cur=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/15g2Hvj91Azgy6oihrL1LsuMwZPM-LLXh/preview"
   }
 ]
