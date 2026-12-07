@@ -21077,5 +21077,26 @@
     "videoChecked": true,
     "isVideo": false,
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DghJHN-B6ZZ",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DghJHN-B6ZZ/?lqvp=bGg4OXI3aTJ3Y3Jr",
+    "date": "2026년 12월 7일 오후 11:02",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "_choosit",
+    "caption": "클로드 코드 쓰는데 .claude 폴더 안에 뭐가 뭔지 헷갈린다면, 이 한 장 저장해 두세요 📌\n\nClaude Code는 프로젝트 폴더에 둔 파일을 보고 일하는 방식을 정해요. 세션 시작할 때 읽는 CLAUDE.md, 깃허브·노션을 붙이는 MCP 설정 .mcp.json, 권한과 훅을 정하는 settings.json, 주제별 규칙 rules, 알아서 꺼내 쓰는 스킬 skills, 역할을 나눈 하위 에이전트 agents까지 위치랑 역할을 한 화면에 정리했어요.\n\n예전 commands 폴더는 지금 스킬로 합쳐졌어요. 원래 파일은 그대로 돌아가지만 새로 만들 땐 skills에 두는 게 좋아요. 바이브 코딩 시작하면서 폴더 구조가 막막하면 여기서부터 보세요.\n\n클로드 스킬이랑 MCP 정리는 프로필 링크에 모아 뒀어요",
+    "localImages": [
+      "images/DghJHN-B6ZZ_1.jpg"
+    ],
+    "localVideo": "",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/19bdMEVzCTa7BtoJUSdOn5WpOoqbLwxVj=w1000"
+    ],
+    "driveVideo": ""
   }
 ]
