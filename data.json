@@ -21040,5 +21040,26 @@
       "https://lh3.googleusercontent.com/d/1Aqv-fxsO1pcl0eFCanQuBgho-17Gr05f=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1QX0B4-6XggXjXjPwgOuqGwiTMpnnaKvr/preview"
+  },
+  {
+    "shortcode": "DgcZZ0Lxns-",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgcZZ0Lxns-/?gwpx=MmN4endwdHV1NWsx",
+    "date": "2026년 12월 7일 오후 10:39",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "kimmarmot_official",
+    "caption": "Claude Code 처음 쓰시나요?\n이 무료 플러그인 5개부터 까세요\n\n1. Claude Mem\n세션이 바뀌어도 Claude가 기억해요.\n프로젝트랑 파일을 기억하니까 매번 다시 설명할 필요가 없어요.\n/plugin marketplace add thedotmack/claude-mem\n/plugin install claude-mem\n\n2. Find Skills\n뭘 만드는지만 말하면 수많은 스킬 중에 딱 맞는 걸 찾아서 설치까지 알아서 해줘요.\n! npx skills add vercel-labs/skills —skill find-skills\n※ 플러그인이 아니라 스킬이에요. 설치 전에 어떤 스킬인지 한 번 확인하세요.\n\n3. AnyDoc\n파워포인트, 엑셀, 워드 파일을 Claude가 바로 읽는 파일로 깔끔하게 바꿔줘요.\n토큰도 훨씬 적게 써요.\n\n4. Claude Code Setup\nAnthropic 공식 플러그인이에요.\n내 프로젝트를 쭉 훑어보고 딱 맞는 스킬, 훅, 에이전트를 골라서 추천해줘요.\n/plugin install claude-code-setup@claude-plugins-official\n\n5. Agent Skills\n기획부터 배포까지 단계별로 Claude Code가 진짜 개발자처럼 일하게 해줘요.\n/plugin marketplace add addyosmani/agent-skills\n/plugin install agent-skills@addy-agent-skills\n\n까먹기 전에 저장해두고 바로 써보세요!\n이런 AI 꿀팁 더 보고 싶으면 팔로우 해주세요 🙌\n\n#ai #chatgpt #claude",
+    "localImages": [
+      "images/DgcZZ0Lxns-_1.jpg"
+    ],
+    "localVideo": "videos/DgcZZ0Lxns-.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1NxalSsrJxqfngPyDwt-2OapI_Qv2tVjo=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1c9UVRlPzMDP-pL8IcrVNhIZSsEOK6Xhm/preview"
   }
 ]
