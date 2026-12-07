@@ -21135,5 +21135,26 @@
     "videoChecked": true,
     "isVideo": false,
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DgpfOprtGHb",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgpfOprtGHb/?evlk=MW0xdTZwcWhjcmRkbw==",
+    "date": "2026년 12월 7일 오후 11:33",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "illbuncoding",
+    "caption": "머클 트리로 파일 100만 개 중 바뀐 1개를 21번 만에 찾았어요\n파일 해시를 둘씩 묶어 다시 해시하면, 맨 위에 루트 해시 하나만 남아요.\n루트가 다르면 다른 쪽 가지만 따라 내려가서, 해시 21개(672바이트)면 끝나요.\nGit 도 같은 원리로, 고친 폴더의 해시만 바뀌어요.\n백업·동기화 스크립트 짤 때 다시 보려면 저장, Git 내부가 궁금하던 동료에겐 보내 주세요.\n#머클트리 #자료구조 #Git #CS기초 #1분코딩",
+    "localImages": [
+      "images/DgpfOprtGHb_1.jpg"
+    ],
+    "localVideo": "videos/DgpfOprtGHb.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1B95Vp4OyDRS6S45AmfAELSiDNPM3OGm0=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1dIuJ29b0xxBlTnHMIUry2wqemZeoONjp/preview"
   }
 ]
