@@ -21156,5 +21156,26 @@
       "https://lh3.googleusercontent.com/d/1B95Vp4OyDRS6S45AmfAELSiDNPM3OGm0=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1dIuJ29b0xxBlTnHMIUry2wqemZeoONjp/preview"
+  },
+  {
+    "shortcode": "DgoQ7kAhjhX",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgoQ7kAhjhX/?gwpx=MWxvczF5dXYwNWM1cA==",
+    "date": "2026년 12월 7일 오후 11:57",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "morning.tech.kr",
+    "caption": "AI가 짠 코드, 확인 없이 그대로 올리고 있다면 커밋 전에 이 세 가지만 쳐 보세요.\n\n1. /diff: 어떤 파일의 어느 줄이 바뀌었는지 한 화면에 보여 줘요.\n2. /code-review: 바뀐 코드에서 버그가 될 만한 곳을 찾아요. --fix 를 붙이면 바로 고쳐 줍니다.\n3. /security-review: 명령어 주입, 데이터 노출 같은 보안 구멍을 따로 점검해요.\n\n보고, 검사하고, 보안까지 확인한 뒤에 올리세요.\n\n💬 7편까지 나올 명령어를 미리 한 페이지에 정리해 뒀어요. 팔로우하고 댓글에 '클로드' 남기면 DM으로 보내드려요\n클로드 코드 입문 6편 · 다음 편은 자리 비워도 알아서 일하게\n출처: Claude Code 공식 문서\n#클로드코드 #ClaudeCode #코드리뷰 #코딩팁 #아침테크뉴스",
+    "localImages": [
+      "images/DgoQ7kAhjhX_1.jpg"
+    ],
+    "localVideo": "videos/DgoQ7kAhjhX.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1k9cpZd7qJ7aZ7hkG1UCM0KaskxNKybyl=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1ZfieEqAtEGLIbFDjMg2sSsxijtRnUYK8/preview"
   }
 ]
