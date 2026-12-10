@@ -21258,5 +21258,26 @@
       "https://lh3.googleusercontent.com/d/1EKoUpszSVxgCPx2f40VLnwHbL-BL-YOm=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1Lvv21VPUxoo41fR3c1VCPXb97PORuMi7/preview"
+  },
+  {
+    "shortcode": "Dgu7cDNBNI9",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/Dgu7cDNBNI9/?hvrq=d201Yjk5ZXB2YXZy",
+    "date": "2026년 12월 10일 오전 10:20",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "index.opensource",
+    "caption": "Disc Image Studio draws on the shiny side of a CD or DVD by choosing which data to burn. We built the command-line tool and turned NASA’s Earthrise photo into an audio CD track. The disc image is the app reading back the track file, and the rainbow sheen is a simulation.\n\nPick a compatible blank disc, load a photo, and use a standard burner. The marks along the spiral reflect light differently, so the picture changes as you tilt the disc. What image would you put on yours?\n\nDisc Image Studio는 굽는 데이터를 골라 CD나 DVD의 반짝이는 면에 그림을 만들어요. 앱의 명령줄 도구를 빌드해 NASA의 ‘지구돋이’를 오디오 CD 트랙으로 바꿨어요. 원형 그림은 앱이 트랙 파일을 다시 읽어 보여 준 미리보기이고, 무지갯빛 장면은 반사 시뮬레이션이에요.\n\n호환되는 공디스크를 고르고 사진을 넣은 뒤 일반 굽기 드라이브를 쓰면 돼요. 나선을 따라 새겨진 자국이 빛을 다르게 반사해서, 디스크를 기울이면 그림이 달라 보이죠. 여러분이라면 어떤 사진을 담고 싶으세요?\n\nDisc Image Studio · JiaFeiMiao-K-Cat · GPL-3.0\nEarthrise · NASA / Bill Anders, public domain\nBurned-disc photo · Catho168\nby @hyun2xyz",
+    "localImages": [
+      "images/Dgu7cDNBNI9_1.jpg"
+    ],
+    "localVideo": "videos/Dgu7cDNBNI9.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/17seFAhGNl7IVWBnpNiivnCAC8DUy_I6v=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1jJjGxOQ3LW9jRO1msh_MutFe8neCj3CA/preview"
   }
 ]
