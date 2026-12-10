@@ -21321,5 +21321,26 @@
       "https://lh3.googleusercontent.com/d/12U_-GbAAzBi9ojahDL0ROdf4ys23r8I_=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1RKH3Tmr92N6EmaeU_vPH72ACbLPMhBDl/preview"
+  },
+  {
+    "shortcode": "DguoydViFWt",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DguoydViFWt/?bqrl=NXRjN2VjZHN3OGpp",
+    "date": "2026년 12월 10일 오전 10:26",
+    "imgIndex": 1,
+    "memo": "#회사업무 #IT운영",
+    "user": "sajo4077@gmail.com",
+    "owner": "illbuncoding",
+    "caption": "단조 스택으로 비교 2억 번을 4만 번 아래로 줄였어요\n숫자마다 오른쪽의 첫 큰 값을 찾을 때, 이중 반복문은 2만 개에 36초가 걸렸어요.\n단조 스택은 답 못 찾은 칸만 쌓고, 큰 값이 오면 꺼내며 답을 적어요.\n칸마다 한 번 들어가고 한 번 나와서 15ms면 끝나요.\n코딩테스트 전날 스택 문제 복습할 때 다시 보려면 저장해 두세요.\n#단조스택 #스택 #알고리즘 #코딩테스트 #1분코딩",
+    "localImages": [
+      "images/DguoydViFWt_1.jpg"
+    ],
+    "localVideo": "videos/DguoydViFWt.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1GYlYJ9Hgv7FmwQHB-pd_-pcZP3CKeJNP=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1jSQ8y-IWhVLafqMtWM3_36a9A7ytSAH1/preview"
   }
 ]
