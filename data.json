@@ -21300,5 +21300,26 @@
       "https://lh3.googleusercontent.com/d/1ActtGZhvX1wh2xdcqOiPnsBOo7Pi7IDq=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1goYD-fFGAZwgt6m3njYeFHDX_pmzXkt_/preview"
+  },
+  {
+    "shortcode": "DgrwYmMOUvm",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgrwYmMOUvm/?hvrq=MTg5NXczbHBtMXAxMg==",
+    "date": "2026년 12월 10일 오전 10:25",
+    "imgIndex": 1,
+    "memo": "#IT운영",
+    "user": "sajo4077@gmail.com",
+    "owner": "ppasaktech",
+    "caption": "root인데 왜 파일이 안 지워질까?\n\n권한이 모자란 게 아닙니다\n파일에 ’바꿀 수 없음‘ 속성이 붙어 있어서입니다\n\nroot는 자물쇠를 전부 여는 열쇠인데\n이 속성은 자물쇠가 아니라 문에 박힌 못입니다\n\n확인하는 순서👇\n1. lsattr 파일이름 → i가 보이면 못이 박힌 파일\n2. chattr -i 파일이름 → 못 뽑기\n3. 그다음에 삭제\n\n💁‍♂️영상에서 못 다룬 것\n\ni 말고 a도 있습니다\na가 붙은 파일은 뒤에 덧붙이기만 되고 지워지지 않습니다\nlsattr에서 a가 보이면 chattr -a로 뗍니다\n\n이 속성은 root만 붙이고 뗄 수 있습니다\n내가 붙인 적 없는 파일에 붙어 있다면\n누군가 이미 root 권한을 가졌다는 뜻입니다\n파일 하나 지우고 끝낼 일이 아닙니다\n\nchattr 명령이 사라졌다면\ne2fsprogs 패키지를 다시 설치하면 돌아옵니다",
+    "localImages": [
+      "images/DgrwYmMOUvm_1.jpg"
+    ],
+    "localVideo": "videos/DgrwYmMOUvm.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/12U_-GbAAzBi9ojahDL0ROdf4ys23r8I_=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1RKH3Tmr92N6EmaeU_vPH72ACbLPMhBDl/preview"
   }
 ]
