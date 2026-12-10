@@ -21177,5 +21177,30 @@
       "https://lh3.googleusercontent.com/d/1k9cpZd7qJ7aZ7hkG1UCM0KaskxNKybyl=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1ZfieEqAtEGLIbFDjMg2sSsxijtRnUYK8/preview"
+  },
+  {
+    "shortcode": "DgtgqeICHM_",
+    "kind": "post",
+    "url": "https://www.instagram.com/p/DgtgqeICHM_/?img_index=3&jplx=MXdvc2Z6ZzVsam5sYw==",
+    "date": "2026년 12월 10일 오전 8:59",
+    "imgIndex": 3,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "ai_tusol",
+    "caption": "댓글에 \"로렌\"이라고 남겨주시면\n콘텐츠에 나온 프롬프트를 전달드리겠습니다\n\n토큰이 생각보다 빨리 닳는다면\n코드보다 먼저 봐야 할 곳이 있습니다\n\n스페이스X 엔지니어 로렌 탄이 X에 올린 글이 화제였죠\nAGENTS.md, 스킬, 커서 룰, 설계 문서처럼 코드가 아닌 텍스트가 쌓일수록 컨텍스트를 잡아먹고 모델 성능까지 떨어뜨릴 수 있다는 내용입니다\n\n그래서 이걸 점검하는 프롬프트를 풀었습니다\n흐름은 이렇습니다\n\n1. 문서와 스킬마다 크기를 재고 문장 단위로 분류합니다\n2. 린터나 테스트로 강제할 수 있는 규칙은 코드로 옮기고 문서에서 지웁니다\n3. 남길 지침은 뺀 버전과 비교 실험해서 정말 도움이 되는지 확인합니다\n4. 한 번도 안 읽힌 문서와 실제로 도움이 된 지침을 점수표로 보고합니다\n\n클로드 코드든 코덱스든 그대로 붙여 넣으면 됩니다\n\n많은 도움 되세요",
+    "localImages": [
+      "images/DgtgqeICHM__1.jpg",
+      "images/DgtgqeICHM__2.jpg",
+      "images/DgtgqeICHM__3.jpg"
+    ],
+    "localVideo": "",
+    "videoChecked": true,
+    "isVideo": false,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1xlyiPu44zv2vDGpMyKaOLmXpPWS7epXA=w1000",
+      "https://lh3.googleusercontent.com/d/1qWyb9AFJmk6MWavxt217HNCqn5YDkr4P=w1000",
+      "https://lh3.googleusercontent.com/d/1MzzNjVXrWkfAT-TXC76oEtmmoBORL_QH=w1000"
+    ],
+    "driveVideo": ""
   }
 ]
