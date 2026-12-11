@@ -21559,5 +21559,26 @@
     "videoChecked": true,
     "isVideo": false,
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DfydmorlXUU",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DfydmorlXUU/?gwpx=eGFrMHc2NHZzaDJt",
+    "date": "2026년 12월 12일 오전 12:12",
+    "imgIndex": 1,
+    "memo": "#IT운영",
+    "user": "sajo4077@gmail.com",
+    "owner": "3sec.dev.interview",
+    "caption": "192.168.0.10 은 공인 IP 일까요, 사설 IP 일까요? | 면접 단골 질문 #3초개발면접\n\n정답: 사설 IP\n192.168 로 시작하는 주소는 사설망용으로 따로 떼어 둔 대역입니다.\n사설 주소는 인터넷으로 라우팅하지 않습니다.\n그래서 여러 조직이 같은 대역을 겹쳐 써도 됩니다.\n\n면접관의 꼬리 질문: 그럼 사설 IP 를 쓰는 PC 는 어떻게 인터넷에 나가나요?\n→ 라우터가 NAT 기능으로 나가는 패킷의 출발지 주소를 공인 IP 로 바꿉니다.\n포트까지 바꾸면 여러 대가 공인 IP 하나를 함께 쓸 수 있습니다.\n\n문의 메일: umseongjun@naver.com\n\n만든 사람\nWebsite: https://umsungjun.com\nGitHub: https://github.com/umsungjun\nLinkedIn: https://www.linkedin.com/in/frontend-developer-umsungjun\n\n#3초개발면접 #사설IP #공인IP #NAT #RFC1918 #네트워크",
+    "localImages": [
+      "images/DfydmorlXUU_1.jpg"
+    ],
+    "localVideo": "videos/DfydmorlXUU.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1m7I55DwCKgszR8-HyR-WcB9Sgc8kgyvN=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1HGI6CugFuRyo8kwYCa5MoEUNAMqfRRPR/preview"
   }
 ]
