@@ -21788,10 +21788,61 @@
     "imgIndex": 13,
     "memo": "#웃짤",
     "user": "sajo4077@gmail.com",
-    "localImages": [],
+    "localImages": [
+      "images/Dg43BxMkrcD_1.webp",
+      "images/Dg43BxMkrcD_2.webp",
+      "images/Dg43BxMkrcD_3.webp",
+      "images/Dg43BxMkrcD_4.webp",
+      "images/Dg43BxMkrcD_5.webp",
+      "images/Dg43BxMkrcD_6.webp",
+      "images/Dg43BxMkrcD_7.webp",
+      "images/Dg43BxMkrcD_8.webp",
+      "images/Dg43BxMkrcD_9.webp",
+      "images/Dg43BxMkrcD_10.webp",
+      "images/Dg43BxMkrcD_11.webp",
+      "images/Dg43BxMkrcD_12.webp",
+      "images/Dg43BxMkrcD_13.webp"
+    ],
     "localVideo": "",
     "videoChecked": true,
-    "retryNeeded": true,
-    "error": "HTTP 429"
+    "owner": "laugh_bbang",
+    "caption": "남자친구가 찍어준 망한 여자친구 사진 전국대회\n\n2026년 5월 말, 국내 온라인 커뮤니티에서 “남자친구가 찍어준 망한 여자친구 사진 전국대회”라는 제목의 게시물이 화제를 모았다.\n\n실제로 대회가 열린 것은 아니며, 남자친구들이 여자친구의 예쁜 모습을 남겨주려다 탄생한 기상천외한 사진들을 모아놓은 것이다.\n\n야경을 배경으로 찍은 사진은 과도한 플래시 때문에 얼굴이 사라지고 눈동자만 남았으며, 그네를 타는 모습을 찍은 사진은 한밤중에 촬영된 심령사진처럼 변해버렸다.\n\n감성적인 역광 사진을 찍으려다 얼굴이 태양으로 변하는가 하면, 바람에 날리는 머리카락이 절묘하게 콧수염을 만들어주기도 했다.\n\n동굴과 야경을 배경으로 찍은 사진들은 공포영화의 한 장면을 연상시켰고, 박물관에서는 전시품의 반사가 얼굴과 겹치는 기막힌 장면까지 탄생했다.\n\n특히 강아지와 타조의 얼굴이 여자친구의 얼굴을 정확하게 가린 사진은 일부러 연출하려 해도 쉽지 않을 만큼 절묘한 구도를 자랑했다.\n\n사진을 못 찍는 것도 재능이라는 말이 나올 정도로 하나같이 독특한 결과물들이었다.\n\n여자친구들은 평생 간직할 인생 사진을 원했지만, 남자친구들은 전 세계 사람들이 평생 기억할 사진을 만들어버렸다.\n-\n👉@laugh_bbang👈 팔로우\n____________________________________________\n.\n.\n.\n#커플 #여친 #남친\n#웃긴짤 #유머짤",
+    "isVideo": false,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1BHD-u1SJRXAfH7BqKIdDK7Fu94dzfs3n=w1000",
+      "https://lh3.googleusercontent.com/d/1BVqvGaOxB8QHVD8cJueytHXzUrzazWx-=w1000",
+      "https://lh3.googleusercontent.com/d/1p6n56OPh0ZT_YmL9DNUqcfApRaiClE1-=w1000",
+      "https://lh3.googleusercontent.com/d/1Xf14ehMzNFOHNKelDG8xkITlw6bG5ivL=w1000",
+      "https://lh3.googleusercontent.com/d/1ifN0cSVpaivLax2sPAd9aKVhMVmiBZxh=w1000",
+      "https://lh3.googleusercontent.com/d/1d0crCBqwfUl1qE20Glp3nmExTbMEHz7I=w1000",
+      "https://lh3.googleusercontent.com/d/12FamkWt65R3YXrkM8U1Tng4PUAOTQeQJ=w1000",
+      "https://lh3.googleusercontent.com/d/1Wf9vUrS1jlrkdrzhw-3GNp9GX1hicIJP=w1000",
+      "https://lh3.googleusercontent.com/d/1CrychSBB0sfp3TzyE95UhNi8vlJBPIY4=w1000",
+      "https://lh3.googleusercontent.com/d/1ZevxkwzoUpoBvlAUr2bqPL7nihqDw2WN=w1000",
+      "https://lh3.googleusercontent.com/d/1kL9-wQSeaFScnFnRpm9wR3CH3pcNmPTW=w1000",
+      "https://lh3.googleusercontent.com/d/1liecNxypMAUx8oyPVvuAFUSOjFQBKC8r=w1000",
+      "https://lh3.googleusercontent.com/d/1sEqaHbHhrl8VTByJllVRogpO6M5xIlYN=w1000"
+    ]
+  },
+  {
+    "shortcode": "DgtvFkric1M",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DgtvFkric1M/?avpt=MTZwN3VsczJvMnZnaA==",
+    "date": "2026년 12월 14일 오전 12:58",
+    "imgIndex": 1,
+    "memo": "#IT운영",
+    "user": "sajo4077@gmail.com",
+    "owner": "3sec.dev.interview",
+    "caption": "10.0.0.0/24 에서 장비에 줄 수 있는 IP, 256개일까요 254개일까요? | 기본이지만 자주 틀리는 질문 #3초개발면접\n\n정답: 254개\n/24 는 앞 24비트가 네트워크 부분이라, 남은 8비트로 주소 256개를 만듭니다.\n첫 주소는 네트워크 자체, 끝 주소는 모두에게 보내는 브로드캐스트용입니다.\n그래서 표준에서 이 둘은 장비 주소로 쓰지 않습니다.\n\n면접관의 꼬리 질문: 그럼 같은 대역을 AWS VPC 서브넷으로 만들면, 몇 개를 쓸 수 있을까요?\n→ 251개입니다.\n네트워크 주소 뒤 3개를 AWS 가 VPC 라우터 등에 쓰려고 더 예약합니다.\n\n내레이션: AI 음성(Supertonic)\n\n문의 메일: umseongjun@naver.com\n\n만든 사람\nWebsite: https://umsungjun.com\nGitHub: https://github.com/umsungjun\nLinkedIn: https://www.linkedin.com/in/frontend-developer-umsungjun\n\n#3초개발면접 #서브넷 #CIDR #브로드캐스트 #AWSVPC #네트워크",
+    "localImages": [
+      "images/DgtvFkric1M_1.jpg"
+    ],
+    "localVideo": "videos/DgtvFkric1M.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1KKeKJ8hOE0V9mh2nqTvaDdHznsMopcus=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/15Lh_FTn7J_b-zYLJC_DT_iCbj4qYzfAo/preview"
   }
 ]
