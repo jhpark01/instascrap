@@ -21854,10 +21854,17 @@
     "imgIndex": 1,
     "memo": "",
     "user": "wusdl486@gmail.com",
-    "localImages": [],
-    "localVideo": "",
+    "localImages": [
+      "images/DdunmeGTFnb_1.jpg"
+    ],
+    "localVideo": "videos/DdunmeGTFnb.mp4",
     "videoChecked": true,
-    "retryNeeded": true,
-    "error": "terminated"
+    "owner": "bab.sang.eat",
+    "caption": "🍤 딤섬맛 100% 성시경새우전 🥒\n\n애호박과 새우만 있으면\n간단하게 만들 수 있어요.\n\n애호박은 소금 1큰술에\n10분 절인 뒤 물기를 꽉 짜주세요.\n\n전분 3큰술이 쫀득한 식감을 살려줘요.\n\n10분 절이는 과정 저장해두세요.\n\n[애호박 새우전 레시피]\n\n재료: 애호박 1개, 소금 1큰술, 새우 적당량, 전분 3큰술, 굴소스 1큰술\n\n1. 애호박을 채 썰어 소금 1큰술에 10분 절여요.\n2. 절인 애호박의 물기를 꽉 짜주세요.\n3. 새우를 잘게 다져 애호박과 섞어요.\n4. 전분 3큰술과 굴소스 1큰술을 넣고 버무려요.\n5. 팬에 한입 크기로 올려 앞뒤로 노릇하게 부쳐요.\n\n#새우전 #애호박새우전",
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1polW7HkNTrI6Jsaii8_7BCm4Dh6BH7_Z=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1nzsvAhbLFrtkF6Nouvu0RkIVGRacuocP/preview"
   }
 ]
