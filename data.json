@@ -21965,5 +21965,26 @@
       "https://lh3.googleusercontent.com/d/1_swnf_nJCU7Xmhu2blqZ92di1eAFC0Nb=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1czNvSc_EGtvJmf8Nx8YlbmYMwiwBnXUk/preview"
+  },
+  {
+    "shortcode": "Dg5LPEBuxTs",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/Dg5LPEBuxTs/?bqrl=cTY2cnhtMW9ubnNs",
+    "date": "2026년 12월 14일 오후 9:55",
+    "imgIndex": 1,
+    "memo": "#IT운영",
+    "user": "sajo4077@gmail.com",
+    "owner": "defendfirst",
+    "caption": "20년 된 취약점, SQL 인젝션이 아직도 뚫리는 이유.\n\n입력값을 쿼리 문자열에 그대로 이어 붙이면 입력이 명령으로 해석됩니다.\n01 인증 우회: OR 1=1 조건으로 비밀번호 없이 로그인\n02 데이터 탈취: UNION SELECT로 다른 테이블 조회, 주석 기호로 뒤쪽 쿼리 제거\n\nOWASP Top 10 2025 5위, 관련 CVE 14,000건 이상. 2023년 MOVEit 사태처럼 랜섬웨어의 입구가 됩니다.\n\n막는 법: 파라미터 바인딩, raw 쿼리 주의, DB 최소 권한.\n\n문의: defendfirst443@gmail.com\n\n#SQL인젝션 #웹보안 #모의해킹 #정보보안 #선방",
+    "localImages": [
+      "images/Dg5LPEBuxTs_1.jpg"
+    ],
+    "localVideo": "videos/Dg5LPEBuxTs.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/12ijsZwUojSpMa0YnDZBQxvBYBq5XUx-d=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/15E9b6eOlhzBTkz1vsrn1CukB2dhz5cBT/preview"
   }
 ]
