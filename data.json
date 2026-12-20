@@ -22354,5 +22354,26 @@
       "https://lh3.googleusercontent.com/d/1jyoXaboQJOfjHmvchBZa5gzM89E04u-P=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1EVkb-gUJDeYzQHHfuvTrv2R5PoRBANPt/preview"
+  },
+  {
+    "shortcode": "DhHbkzPRYqU",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DhHbkzPRYqU/?lqvp=MXg1cWFnc3l2ZXE1bA==",
+    "date": "2026년 12월 20일 오후 10:40",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "q_deep_runner",
+    "caption": "앤트로픽이 이번엔 아예 프로그래밍 언어를 하나 만들었네요. 이름은 Rattle인데, 코드가 맞는지 수학으로 증명까지 해 주는 언어입니다.\n\n코드를 대부분 AI가 짜는 시대엔 그 코드가 맞는지 누가 확인하냐는 질문에 앤트로픽이 내놓은 답 같습니다.\n\n함수마다 지켜야 할 약속을 적어 두면, 실행 파일의 기계어까지 그 약속이 지켜지는지 증명하는 방식입니다. 번거로운 증명은 AI가 돕도록 AI용 스킬 2개도 같이 넣어 뒀습니다.\n\n증명했다고 느린 것도 아닙니다. 증명된 레이 트레이서가 물체 1,140만 개짜리 장면을 인텔 Embree와 비슷한 속도로 그렸다고 합니다(예비 측정).\n\nCPU를 수학으로 옮긴 모델도 같이 공개했는데, 그 위에서 리눅스가 부팅되고 둠까지 돌아갑니다.\n다만 연구용 미리보기라 관리도 안 하고 보안 검토도 받지 않았습니다. 실제 서비스에는 쓰지 말라고 README에 적혀 있습니다.\n\n이제 AI한테 \"제 컴퓨터에선 됐는데요\"는 안 통하겠네요 😂\n\n출처 : GitHub(anthropics/rattle)\n\n#앤트로픽 #Anthropic #Rattle #프로그래밍언어 #코딩 #개발자 #AI코딩 #인공지능 #AI #찐AI",
+    "localImages": [
+      "images/DhHbkzPRYqU_1.jpg"
+    ],
+    "localVideo": "videos/DhHbkzPRYqU.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1UyzVbhp-INetFqaIOCPSC-8sShhdmump=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1FJHFCmRcW6BFjOlC8bR2qOa5maSZe3i7/preview"
   }
 ]
