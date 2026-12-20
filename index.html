@@ -50,6 +50,7 @@
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
     }
+    .tag-bar.expanded { flex-wrap: wrap; overflow-x: visible; }
     .tag-bar::-webkit-scrollbar { display: none; }
     .tag-chip { flex-shrink: 0; }
     .grid { padding: 0 12px 48px; margin: 12px auto; gap: 14px; grid-template-columns: 1fr; }
@@ -157,6 +158,31 @@
     gap: 6px;
     align-items: center;
   }
+  .tag-search {
+    width: 126px;
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 3px 10px;
+    font-size: 12px;
+    outline: none;
+    flex-shrink: 0;
+    transition: width 0.15s ease, border-color 0.15s ease;
+  }
+  .tag-search:focus { width: 165px; border-color: var(--accent); }
+  .tag-chips { display: contents; }
+  .tag-more {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 3px 9px;
+    font-size: 12px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .tag-more:hover { color: var(--text); border-color: var(--muted); }
   .tag-chip {
     background: rgba(255, 77, 121, 0.12);
     color: #ff7aa2;
@@ -373,7 +399,10 @@
     <span id="syncStatus" style="font-size:12px;padding:5px 10px;border-radius:99px;background:#1f2430;color:#949ba8;"></span>
     <span id="count" class="count"></span>
   </div>
-  <div id="tagBar" class="tag-bar"></div>
+  <div id="tagBar" class="tag-bar">
+    <input id="tagSearch" class="tag-search" type="search" placeholder="🔍 #태그 검색" />
+    <div id="tagChips" class="tag-chips"></div>
+  </div>
 </header>
 <main id="grid" class="grid"></main>
 <button id="topBtn" class="top-btn" title="맨 위로 이동">↑</button>
@@ -605,6 +634,13 @@ function saveMemo(p, nextMemo) {
 }
 let allSortedTags = [];
 let editingPost = null;
+let tagSearchQuery = '';
+let tagsExpanded = false;
+
+document.getElementById('tagSearch')?.addEventListener('input', e => {
+  tagSearchQuery = e.target.value;
+  renderTagBar();
+});
 
 function renderTagBar() {
   const counts = new Map();
@@ -613,18 +649,45 @@ function renderTagBar() {
     for (const t of getTags(p.memo)) counts.set(t, (counts.get(t) || 0) + 1);
   }
   const bar = document.getElementById('tagBar');
-  bar.innerHTML = '';
+  const wrap = document.getElementById('tagChips');
+  const searchEl = document.getElementById('tagSearch');
+  wrap.innerHTML = '';
   const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
   allSortedTags = sorted.map(([t]) => t);
+
+  if (searchEl) searchEl.style.display = sorted.length ? '' : 'none';
 
   const dl = document.getElementById('tagSuggestions');
   if (dl) {
     dl.innerHTML = allSortedTags.map(t => '<option value="#' + t + '"></option><option value="' + t + '"></option>').join('');
   }
 
-  for (const [tag, cnt] of sorted) {
+  const TOP_N = 4;
+  const tq = tagSearchQuery.replace(/^#+/, '').trim().toLowerCase();
+  const activeQuery = query.trim().toLowerCase();
+  let visible;
+  if (tq) {
+    visible = sorted.filter(([tag]) => tag.toLowerCase().includes(tq));
+  } else if (tagsExpanded) {
+    visible = sorted;
+  } else {
+    visible = sorted.slice(0, TOP_N);
+    const activeEntry = sorted.slice(TOP_N).find(([tag]) => activeQuery === ('#' + tag).toLowerCase());
+    if (activeEntry) visible.push(activeEntry);
+  }
+
+  bar.classList.toggle('expanded', tagsExpanded || !!tq);
+
+  if (tq && !visible.length) {
+    const empty = document.createElement('span');
+    empty.style.cssText = 'font-size:12px;color:var(--muted);padding:3px 6px;';
+    empty.textContent = '일치하는 #태그 없음';
+    wrap.appendChild(empty);
+  }
+
+  for (const [tag, cnt] of visible) {
     const chip = document.createElement('button');
-    const isAct = query.trim().toLowerCase() === ('#' + tag).toLowerCase();
+    const isAct = activeQuery === ('#' + tag).toLowerCase();
     chip.className = 'tag-chip' + (isAct ? ' active' : '');
     chip.textContent = '#' + tag + ' (' + cnt + ')';
     chip.onclick = () => {
@@ -633,7 +696,18 @@ function renderTagBar() {
       query = qEl.value;
       render();
     };
-    bar.appendChild(chip);
+    wrap.appendChild(chip);
+  }
+
+  if (!tq && sorted.length > TOP_N) {
+    const more = document.createElement('button');
+    more.className = 'tag-more';
+    more.textContent = tagsExpanded ? '접기 ▲' : '+' + (sorted.length - TOP_N) + '개 더보기';
+    more.onclick = () => {
+      tagsExpanded = !tagsExpanded;
+      renderTagBar();
+    };
+    wrap.appendChild(more);
   }
 }
 
