@@ -22375,5 +22375,26 @@
       "https://lh3.googleusercontent.com/d/1UyzVbhp-INetFqaIOCPSC-8sShhdmump=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1FJHFCmRcW6BFjOlC8bR2qOa5maSZe3i7/preview"
+  },
+  {
+    "shortcode": "DhHkFhfuxiQ",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DhHkFhfuxiQ/?fqnt=MWN3Y3pjNGsxZXh1YQ==",
+    "date": "2026년 12월 20일 오후 10:42",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "ppasaktech",
+    "caption": "서버에 들어온 해커가 /tmp부터 찾는 이유\n\n1. 누구나 쓸 수 있어요\n/tmp의 권한은 1777 입니다\n권한이 낮은 계정도 파일을 만들 수 있는 world-writable 디렉터리입니다\n\n2. 가만히 둬도 지워요\n배포판마다 방식이 다른데, 새로 설치한 Debian 13은 /tmp가 tmpfs라 재부팅하면 비워지고, 10일 동안 쓰지 않은 파일도 지웁니다, systemd의 기본 설정은 재부팅 때 비우지 않고 10일 지난 파일을 지워요\n\n3. 임시 파일 사이에 섞여요\n채굴 악성코드 Kinsing은 /tmp/kdevtmpfsi라는 이름으로 숨었어요\n\n/dev/shm은 tmpfs입니다\n파일이 디스크가 아니라 메모리에 있고 재시작하면 사라져요 Microsoft는 XorDdos가 이 점을 써서 감염 경로를 가렸다고 분석했는데, 다만 스왑을 쓰는 서버에서는 tmpfs의 내용이 스왑 영역으로 내려갈 수 있어요\n\n방어 가이드\n/tmp와 /dev/shm을 noexec, nosuid, nodev 옵션으로 마운트합니다, mount | grep -e /tmp -e /dev/shm 으로 확인해요\n\n/tmp 줄이 안 나오면 별도 마운트가 아니라는 뜻이에요, tmpfs나 별도 파티션으로 나눠야 옵션을 걸 수 있어요\n\nnoexec의 한계👇\n직접 실행만 막을 뿐, sh나 python 같은 인터프리터에 파일을 넘겨 돌리는 것은 막지 못해요😭\n예를 들어, perfctl 악성코드의 스크립트의 경우 /tmp에 noexec가 걸려 있으면 exec로 다시 마운트했어요",
+    "localImages": [
+      "images/DhHkFhfuxiQ_1.jpg"
+    ],
+    "localVideo": "videos/DhHkFhfuxiQ.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/16qi0zDQWpG5_FYd2bDLNxbJCELM69OYG=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1BDzOYB0VnHj4mK28q_kc2KngGM4G90vY/preview"
   }
 ]
