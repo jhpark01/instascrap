@@ -113,6 +113,34 @@ async function fetchYouTube(shortcode) {
   };
 }
 
+async function fetchInstagramOg(shortcode) {
+  try {
+    const res = await fetch(`https://www.instagram.com/p/${shortcode}/`, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' }
+    });
+    if (!res.ok) return null;
+    const html = await res.text();
+    const meta = prop => {
+      const m = html.match(new RegExp(`<meta[^>]+property="${prop}"[^>]+content="([^"]*)"`, 'i'))
+        || html.match(new RegExp(`<meta[^>]+content="([^"]*)"[^>]+property="${prop}"`, 'i'));
+      return m ? decodeHtml(m[1]) : '';
+    };
+    const ogImg = meta('og:image');
+    const ogTitle = meta('og:title');
+    const ogDesc = meta('og:description');
+    if (!ogImg && !ogTitle && !ogDesc) return null;
+    const owner = ogDesc.match(/\s-\s([A-Za-z0-9._]+)\s+on\s/)?.[1]
+      || ogTitle.match(/^(.+?)\s+on Instagram:/i)?.[1]?.trim()
+      || '';
+    const capSrc = ogDesc || ogTitle;
+    const capMatch = capSrc.match(/:\s*"([\s\S]*)"\.?\s*$/);
+    const caption = (capMatch ? capMatch[1] : '').trim();
+    return { owner, caption, imageUrls: ogImg ? [ogImg] : [], videoUrl: '', isVideo: false };
+  } catch {
+    return null;
+  }
+}
+
 async function fetchEmbed(shortcode) {
   if (shortcode.startsWith('yt_')) return fetchYouTube(shortcode);
   const endpoints = [
@@ -180,6 +208,15 @@ async function fetchEmbed(shortcode) {
     const capBlock = html.match(/<div class="Caption">([\s\S]*?)<div class="CaptionComments">/)?.[1] || '';
     const withoutUser = capBlock.replace(/<a class="CaptionUsername"[\s\S]*?<\/a>/, '');
     caption = decodeHtml(withoutUser);
+  }
+
+  if (!imageUrls.length && !videoUrl) {
+    const og = await fetchInstagramOg(shortcode);
+    if (og) {
+      owner = owner || og.owner;
+      caption = caption || og.caption;
+      imageUrls = og.imageUrls;
+    }
   }
 
   return { owner, caption, imageUrls, videoUrl, isVideo };
@@ -1871,7 +1908,7 @@ async function main() {
   const items = [...parsed, ...extraItems];
 
   let done = 0;
-  const CONCURRENCY = 12;
+  const CONCURRENCY = 3;
   const queue = [...items];
 
   async function worker() {
@@ -1916,7 +1953,10 @@ async function main() {
             const vOk = await downloadImage(meta.videoUrl, path.join(OUT_DIR, vRel));
             if (vOk) localVideo = vRel;
           }
+          const gotMedia = localImages.length > 0 || !!localVideo;
+          const nextRetry = (cached?.retryCount || 0) + 1;
           delete item.retryNeeded;
+          delete item.retryCount;
           delete item.error;
           Object.assign(item, {
             owner: meta.owner || cached?.owner || '',
@@ -1926,11 +1966,22 @@ async function main() {
             videoChecked: true,
             isVideo: meta.isVideo
           });
+          if (!gotMedia && nextRetry < 2) {
+            item.retryNeeded = true;
+            item.retryCount = nextRetry;
+          }
         } catch (err) {
+          const nextRetry = (cached?.retryCount || 0) + 1;
           item.localImages = cached?.localImages || [];
           item.localVideo = cached?.localVideo || '';
           item.videoChecked = true;
           item.error = err.message;
+          if (nextRetry < 2) {
+            item.retryNeeded = true;
+            item.retryCount = nextRetry;
+          } else {
+            delete item.retryNeeded;
+          }
         }
       }
       done++;
@@ -1962,9 +2013,12 @@ export async function downloadPost(item) {
       const vOk = await downloadImage(meta.videoUrl, path.join(OUT_DIR, vRel));
       if (vOk) localVideo = vRel;
     }
+    const gotMedia = localImages.length > 0 || !!localVideo;
+    const nextRetry = (item.retryCount || 0) + 1;
     delete item.retryNeeded;
+    delete item.retryCount;
     delete item.error;
-    return Object.assign(item, {
+    Object.assign(item, {
       owner: meta.owner || item.owner || '',
       caption: meta.caption || item.caption || '',
       localImages,
@@ -1972,6 +2026,11 @@ export async function downloadPost(item) {
       videoChecked: true,
       isVideo: meta.isVideo
     });
+    if (!gotMedia && nextRetry < 2) {
+      item.retryNeeded = true;
+      item.retryCount = nextRetry;
+    }
+    return item;
   } catch (err) {
     console.error(`[downloadPost 재시도 예약] ${item.shortcode}:`, err.message);
     return Object.assign(item, {
