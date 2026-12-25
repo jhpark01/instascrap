@@ -22559,5 +22559,26 @@
       "https://lh3.googleusercontent.com/d/1lWJb2M6sASYRneu04Arb_3cYZaIxdwpW=w1000"
     ],
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DhVK_CFzxyW",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DhVK_CFzxyW/?jplx=bzBwOGlwODk4d3g1",
+    "date": "2026년 12월 25일 오전 9:09",
+    "imgIndex": 1,
+    "memo": "#보안",
+    "user": "sajo4077@gmail.com",
+    "owner": "ppasaktech",
+    "caption": "서버에 들어온 공격자가 먼저 치는 명령어 3개\n\nid\n지금 어떤 계정인지 확인합니다\n웹 서버의 취약점으로 들어오면 웹 서버를 실행하는 서비스 계정(Debian이면 www-data)의 권한입니다\n\nsudo -l\n이 계정이 sudo로 실행할 수 있는 명령을 봅니다\n허용된 것이 없는 서비스 계정은 비밀번호를 요구받고 끝납니다\n\nfind / -perm -4000 -type f 2>/dev/null\nSUID 비트가 켜진 파일을 찾습니다\nSUID 파일은 실행한 사람이 아니라 파일 소유자의 권한으로 실행됩니다\n소유자가 root면 누가 실행해도 root 권한입니다\n\n💻점검\n배포판 기본 목록(passwd, su, mount, sudo 등)에 없는 파일이 나오면 왜 있는지 확인합니다\n필요 없으면 SUID 비트를 내립니다\n\n웹 서버 프로세스가 id, whoami를 실행하는 것은 탐지 규칙이 보는 신호입니다",
+    "localImages": [
+      "images/DhVK_CFzxyW_1.jpg"
+    ],
+    "localVideo": "videos/DhVK_CFzxyW.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1K5QojSBRnR42GaiD5BapJcJClIwKSyO6=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1MnrIB7tER1yhNGiUuArDcJqUDZFCJQEu/preview"
   }
 ]
