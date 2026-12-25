@@ -22630,5 +22630,38 @@
       "https://lh3.googleusercontent.com/d/1TD-vnDSpiNK-hj6SQOILJBH8wrxT6gKB=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1TOP7IcuUVE1nxtvukWsD3MBT1r7lmeL2/preview"
+  },
+  {
+    "shortcode": "DhXhTQUIHmC",
+    "kind": "post",
+    "url": "https://www.instagram.com/p/DhXhTQUIHmC/?img_index=7&gwpx=MTF4aDVobmphaHdiOQ==",
+    "date": "2026년 12월 25일 오후 10:12",
+    "imgIndex": 7,
+    "memo": "#IT운영",
+    "user": "sajo4077@gmail.com",
+    "owner": "3sec.dev.interview",
+    "caption": "OSI 7계층, 면접에 나오는 것만\n\nIP 는 3계층(네트워크 계층)에서 동작합니다.\n4계층은 포트 번호, 3계층은 IP 주소, 2계층은 MAC 주소를 봅니다.\nTCP/IP 4계층에서 IP 는 인터넷 계층입니다.\n\n문의 메일: umseongjun@naver.com\n\n만든 사람\nWebsite: https://umsungjun.com\nGitHub: https://github.com/umsungjun\nLinkedIn: https://www.linkedin.com/in/frontend-developer-umsungjun\n\n#3초개발면접 #네트워크 #OSI7계층 #TCPIP #로드밸런서 #CS면접",
+    "localImages": [
+      "images/DhXhTQUIHmC_1.jpg",
+      "images/DhXhTQUIHmC_2.jpg",
+      "images/DhXhTQUIHmC_3.jpg",
+      "images/DhXhTQUIHmC_4.jpg",
+      "images/DhXhTQUIHmC_5.jpg",
+      "images/DhXhTQUIHmC_6.jpg",
+      "images/DhXhTQUIHmC_7.jpg"
+    ],
+    "localVideo": "",
+    "videoChecked": true,
+    "isVideo": false,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1bGrhoI7GvJCT6cr6hqfI7PPx5DkljugX=w1000",
+      "https://lh3.googleusercontent.com/d/124-FGdRekZgyjWQRzRGG6EV3oHf405pF=w1000",
+      "https://lh3.googleusercontent.com/d/1KU6jgLgQxREbxg_kEmz_oo5DTiNe-AYD=w1000",
+      "https://lh3.googleusercontent.com/d/1oScWwken6IKFg1n5_TNKKT9pzssFPSwW=w1000",
+      "https://lh3.googleusercontent.com/d/1QEymSduxKOeYWCOQtwjH2ISOZlGOqS23=w1000",
+      "https://lh3.googleusercontent.com/d/1NWv6MPdKgSI8R-rNY2UcQBwjtlRb7RNh=w1000",
+      "https://lh3.googleusercontent.com/d/1Ke7V6LYUtCsbWMG0rf5l7wEqjVC3dxde=w1000"
+    ],
+    "driveVideo": ""
   }
 ]
