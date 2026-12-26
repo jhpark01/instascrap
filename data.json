@@ -22818,5 +22818,26 @@
       "https://lh3.googleusercontent.com/d/1RBOKK-VxA9OkewAC0D2fvOtZgmWrnmKB=w1000"
     ],
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DhaMllZpgvB",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DhaMllZpgvB/?avpt=MWtxaG9jb3IycGNsMw==",
+    "date": "2026년 12월 26일 오후 9:45",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "sdk.kim.builds",
+    "caption": "AI 에이전트 전용 브라우저가 새로 나왔어요.\n이름은 옵스큐라, 무료 오픈소스예요 👇\n\n① 왜 새 브라우저가 필요하냐면\n→ AI 에이전트 상당수가 아직 크롬을 써요\n→ 근데 크롬은 사람 쓰라고 만든 거라 탭, 확장 프로그램, 창이 AI한테는 다 짐이에요\n\n② 옵스큐라는\n→ 러스트로 만든 헤드리스 브라우저, 깃허브 별이 4만 4천 개가 넘어요\n→ 옵스큐라가 직접 재 보니 간단한 웹페이지 하나 여는 데 크롬은 약 500밀리초, 옵스큐라는 51밀리초 걸렸대요\n→ 클라우드플레어의 에이전트용 브라우저(Kitesurf)도 첫 시제품을 옵스큐라로 시작했대요\n\n③ 클로드 데스크톱에 MCP로 연결하면\n→ 클로드가 웹사이트를 열고, 페이지를 읽고, 버튼까지 눌러요\n→ 경쟁사 가격 비교 같은 조사를 알아서 해 줘요\n\n⚠️ 속도 수치는 옵스큐라 쪽 자체 측정이에요. 자주 여는 페이지로 한 번 직접 재 보세요.\n\n나중에 따라 해 보시려면 저장해 두세요.\n\n🎁 패스트캠퍼스 '김스듴 AI 자동화 시스템' 강의 할인\n쿠폰 코드: 낭만빌더김스듴할인\n할인율: 15% (약 3만 3천 원)\n사용 기간: 12월 31일(목)까지\n강의 링크는 프로필에 있어요\n\n.\n.\n.\n#AI #인공지능 #AI에이전트 #클로드 #ClaudeDesktop #MCP #오픈소스 #깃허브 #브라우저 #크롬 #러스트 #업무자동화 #AI활용 #개발자 #낭만빌더",
+    "localImages": [
+      "images/DhaMllZpgvB_1.jpg"
+    ],
+    "localVideo": "videos/DhaMllZpgvB.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/13pexM_YxAOdqHwVBlsoxGA75Md5D2qzp=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1iOCMQNbOF5VmnSH6pilfYpCw-qDZAN2-/preview"
   }
 ]
