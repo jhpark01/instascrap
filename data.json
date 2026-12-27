@@ -22955,5 +22955,26 @@
       "https://lh3.googleusercontent.com/d/1P88b0kpfdSeMPNxZd0gUTfkcgS-Uz_8c=w1000"
     ],
     "driveVideo": ""
+  },
+  {
+    "shortcode": "Dhb9MMlSG5B",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/Dhb9MMlSG5B/?cnvx=NXczb2YzdnQ2NTM1",
+    "date": "2026년 12월 27일 오후 10:40",
+    "imgIndex": 1,
+    "memo": "#WSM",
+    "user": "sajo4077@gmail.com",
+    "owner": "forge_korea",
+    "caption": "200만 원 넘는 맥북 안 사고도 윈도우 PC에서 맥 앱을 그대로 돌릴 수 있습니다 💻\n\n지금 GitHub에서 ★8.6K+ 돌파하며 급상승 중인 무료 오픈소스 WSM(Windows Subsystem for macOS)입니다.\n\nWSL처럼 윈도우 백그라운드에서 macOS Tahoe(26) 런타임을 자동 구성해 주고,\nXcode · iOS 시뮬레이터 · GarageBand · Logic Pro · Safari까지\n윈도우 작업표시줄 위 개별 창으로 바로 띄울 수 있습니다.\n\n핵심 기능 4가지\n① 윈도우 앱과 나란히 개별 창 + 작업표시줄·시작 메뉴 통합\n② ~/Windows 경로로 윈도우 파일·클립보드 즉시 공유\n③ Settings > Mac mode 켜면 macOS 전체 데스크톱 1클릭 전환\n④ 설치 파일 1개(WSM-Setup-0.2.9.exe)로 자동 마법사 세팅 (Apache-2.0 무료)\n\n⚠️ 설치 전 확인\n· Windows 10(21H2+) / Windows 11 + 가상화(WHPX) 활성화 필요\n· iOS 시뮬레이터 기준 PC RAM 16GB 이상 · SSD 권장\n· 반드시 공식 GitHub Releases에서만 다운로드하세요!\n\n📄 @forge_korea 팔로우 후 댓글에 '맥앱' 남기시면\n[WSM 설치·WHPX 세팅·GPU 오류 해결·프롬프트 4종 6P PDF 가이드]를 바로 DM으로 보내드립니다!\n(이미 팔로우하셨는데 DM이 안 열리면 10초 뒤 '팔로우했어요.' 버튼을 한 번 더 눌러주세요 🙌)\n\n#맥앱 #윈도우 #오픈소스 #깃허브 #개발자꿀팁 #Xcode #로직프로 #AI트렌드 #생산성툴 #FORGE",
+    "localImages": [
+      "images/Dhb9MMlSG5B_1.jpg"
+    ],
+    "localVideo": "videos/Dhb9MMlSG5B.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1ezEEYW6YFIIiXHPEtUhPBzyTdeaAESqk=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1orsorV4eY6c0xk-OUKCLjOgZxtfPpiIF/preview"
   }
 ]
