@@ -23199,5 +23199,54 @@
       "https://lh3.googleusercontent.com/d/1FAM87Wtqu5LyJVz0rWBGH3d2JMZR7SJi=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/15XAiDvzXh7h_zfS__tZLrGog9M0_hOHA/preview"
+  },
+  {
+    "shortcode": "Dhe4SJCHzx-",
+    "kind": "post",
+    "url": "https://www.instagram.com/p/Dhe4SJCHzx-/?img_index=15&evlk=b29hMDRneTRyZzVs",
+    "date": "2026년 12월 29일 오전 2:17",
+    "imgIndex": 15,
+    "memo": "#보안",
+    "user": "sajo4077@gmail.com",
+    "owner": "peakon.mag",
+    "caption": "🕵️ AI 검열이 그렇게 심하다는데, 해킹 사태는 왜 더 터지는 걸까?\n\nAI에 직접 ”해킹해 줘“라고 하면 안전장치에 바로 막힘\n : 클로드나 챗GPT 같은 최신 상용 모델은 무단 침입이나 악성 코드 요청을 기본 차단하고 있음\n → 그런데도 최근 국내외 금융권과 기업을 노린 AI 기반 해킹 사고가 오히려 급증하는 중임.\n\n주범으로 지목된 건 깃허브에 풀린 오픈소스 AI 도구 ’ARTEX(아르텍스)‘임\n : 원래는 기업이 자사 보안 취약점을 점검하려고 만든 LLM 멀티 에이전트 기반 자율 모의 해킹(펜테스트) 도구였음\n : 한국 금융권 해킹(보도 기준 6만 7,000명 정보 유출)에 악용된 정황이 드러났고, 미국 FBI도 2026년 11월 국가 연계 해커와 범죄 조직들이 \n\nARTEX를 전 세계 기업 공격에 쓰고 있다며 긴급 경고를 발령함\n : 원 저장소가 비공개로 전환된 뒤에도 커뮤니티 포크 버전(BaaRai/ARTEX)이 깃허브 스타 5.5만 개를 넘기며 누구나 내려받을 수 있는 상태임\n → 단일 AI는 해킹을 거부하지만, ’보안 점검‘ 명분으로 맥락을 꾸미고 계획·코드 작성·요청 전송을 여러 AI 에이전트에 쪼개 맡기면 개별 AI가 전체 공격 의도를 파악하지 못한 채 24시간 취약점을 스캔·공략하는 구조임.\n\n대응의 핵심은 기본적인 보안 업데이트와 사전 자체 점검임\n : 사용하는 프레임워크와 라이브러리의 보안 패치를 제때 적용하고, ARTEX 같은 도구는 반드시 권한이 있는 본인·자사 서비스의 취약점을 미리 찾아 막는 용도로만 써야 함\n → 호기심에라도 허가 없이 남의 웹사이트를 스캔하거나 테스트하는 순간 정보통신망법 위반으로 실제 수사 대상이 될 수 있음.\n\n우리 보안 패치는 미루지 말고 챙기자..!\n\n💡 inspired by 코딩애플\n\n#AI해킹 #ARTEX #사이버보안 #AI뉴스 #정보보안",
+    "localImages": [
+      "images/Dhe4SJCHzx-_1.jpg",
+      "images/Dhe4SJCHzx-_2.jpg",
+      "images/Dhe4SJCHzx-_3.jpg",
+      "images/Dhe4SJCHzx-_4.jpg",
+      "images/Dhe4SJCHzx-_5.jpg",
+      "images/Dhe4SJCHzx-_6.jpg",
+      "images/Dhe4SJCHzx-_7.jpg",
+      "images/Dhe4SJCHzx-_8.jpg",
+      "images/Dhe4SJCHzx-_9.jpg",
+      "images/Dhe4SJCHzx-_10.jpg",
+      "images/Dhe4SJCHzx-_11.jpg",
+      "images/Dhe4SJCHzx-_12.jpg",
+      "images/Dhe4SJCHzx-_13.jpg",
+      "images/Dhe4SJCHzx-_14.jpg",
+      "images/Dhe4SJCHzx-_15.jpg"
+    ],
+    "localVideo": "",
+    "videoChecked": true,
+    "isVideo": false,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1pBlhANK_5sH9ABllyP2_NjNVxFGAePTt=w1000",
+      "https://lh3.googleusercontent.com/d/184no9mo-uYyHDH0mx2eS2PNQrwYBGi_H=w1000",
+      "https://lh3.googleusercontent.com/d/1vvEWekEG08lLGW-_N7p3oN7HSSu0FkCp=w1000",
+      "https://lh3.googleusercontent.com/d/1p042EnqpDgZQq2ltBGOjHZcc98PtZWgR=w1000",
+      "https://lh3.googleusercontent.com/d/1BiESL-i_8g_sMZaABoX7-UnwHAD3acRh=w1000",
+      "https://lh3.googleusercontent.com/d/1HHcBNduS5LeRA128qoj0Hm4CTeBp5NAP=w1000",
+      "https://lh3.googleusercontent.com/d/16v53sDSH-FdjlJ-DSBafI4UB_3kRirKK=w1000",
+      "https://lh3.googleusercontent.com/d/1EK-we6IUrRRJ_e_NUQ9SCjpsBnPMA_i8=w1000",
+      "https://lh3.googleusercontent.com/d/1lL-E6k3tNJLY3MwhLSjyEwQXFR4EwFuS=w1000",
+      "https://lh3.googleusercontent.com/d/10B1YcbSyHFyeKrBqhjtSvNba0pTHCuAO=w1000",
+      "https://lh3.googleusercontent.com/d/1u8LHS9mp8WIE2bl6u2SruXXWfX_ZQYg6=w1000",
+      "https://lh3.googleusercontent.com/d/17pryfcc9dOgmO8XUklqFsu1G-0BWlx1k=w1000",
+      "https://lh3.googleusercontent.com/d/1ivcyE-0wEOSn8TgmlVL27ASIvbUAQDn0=w1000",
+      "https://lh3.googleusercontent.com/d/1VgeygRIBP7D29O22O1KZ79sucPA94rWJ=w1000",
+      "https://lh3.googleusercontent.com/d/11NsrghAllYawd7mcLjdZflnc6X2Fmw7v=w1000"
+    ],
+    "driveVideo": ""
   }
 ]
