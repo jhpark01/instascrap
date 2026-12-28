@@ -23248,5 +23248,26 @@
       "https://lh3.googleusercontent.com/d/11NsrghAllYawd7mcLjdZflnc6X2Fmw7v=w1000"
     ],
     "driveVideo": ""
+  },
+  {
+    "shortcode": "DhZrRJDBlb_",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DhZrRJDBlb_/?cnvx=MXI3cnY2aW56dDA2MA==",
+    "date": "2026년 12월 29일 오전 7:10",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "captain_kim.ai",
+    "caption": "유튜브 강의, 아직도 직접 보세요?\n\n이제 클로드가 대신 보고, 배운 걸 ’스킬‘로 저장해 둡니다\n\n① 클로드 코드에 claude-video 링크를 넣고 ”스킬 설치해 줘“\n② 배우게 하고 싶은 영상 링크를 넣습니다\n③ 이렇게 말합니다 → ”이거 보고 여기서 가르치는 걸 배워서 내가 계속 쓸 수 있는 스킬로 만들어 줘“\n\n그러면 클로드가\n✔ 영업 강의를 넣으면, 그 방식 그대로 영업 메일이랑 제안서를 써 주고\n✔ 개발 강의를 넣으면, 배운 방식 그대로 개발을 시작합니다\n\n🍊 사람은 강의를 봐도 며칠이면 다 까먹습니다\n🥫 클로드는 스킬로 저장해 둬서 계속 꺼내 씁니다\n\n※ 클로드 코드(데스크톱 앱 ’코드‘ 탭 · VS Code · 터미널)에서만 됩니다. 채팅창이랑 코워크에서는 안 됩니다\n※ 클로드 코드는 유료 요금제(Pro 이상)에서 쓸 수 있습니다\n※ 처음 한 번은 준비물이 필요합니다 → 무료 구글 AI 키 하나, 또는 파이썬 · FFmpeg · yt-dlp\n※ 영상은 한 번에 하나씩, 10분 안쪽이 가장 정확합니다 · 배우는 정도는 영상마다 다릅니다 · 영상 속 화면은 예시입니다 · 2026년 12월 기준\n\n설치하는 방법부터 그대로 쓰는 문장까지 싹 정리했습니다.\n팔로우하고 아무 댓글이나 남겨 주세요. 자료 볼 수 있는 방법을 DM으로 바로 보내 드립니다.\n\n#클로드 #클로드코드 #유튜브 #AI공부 #ai",
+    "localImages": [
+      "images/DhZrRJDBlb__1.jpg"
+    ],
+    "localVideo": "videos/DhZrRJDBlb_.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1k7Nt0TwjIqlez2iKiIpKoFMGK2Jq6lvC=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1Cc9fS4YCN92jj4zmAsCMz0DNvl_utnfa/preview"
   }
 ]
