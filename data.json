@@ -23317,5 +23317,26 @@
       "https://lh3.googleusercontent.com/d/1yhjk8VM1nrSz_J_q4h2BOFd_ljJM8GsS=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1PiHvsSGFt9ZM25QGYixVhvAmwHCsL9wR/preview"
+  },
+  {
+    "shortcode": "DhfiAXvhTFT",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DhfiAXvhTFT/?dmpr=MWNja2hsYm90aHVqbg==",
+    "date": "2026년 12월 30일 오전 12:23",
+    "imgIndex": 1,
+    "memo": "#AI코딩",
+    "user": "sajo4077@gmail.com",
+    "owner": "developrun",
+    "caption": "\"태호님~ 우리도 사내 LLM 구축하게 GPU 서버 스펙 좀 뽑아주세요!\" 🖥️\n…GPU 견적서의 충격부터 이중화(HA)·VRAM 폭발까지, 인프라개발자의 하루가 시작됩니다 🤣\n\n1. AI 프로젝트 GPU 견적서의 충격\n2. 클라우드 아키텍처와 이중화(HA)의 늪\n3. AI 모델 서빙과 메모리(VRAM) 폭발\n4. '인프라가 느린 거 아니에요?' 억울한 누명\n5. 보이지 않는 곳을 지키는 무대 뒤의 영웅\n\n\"네… 임원전용 심호흡 멘트부터 다시 준비할게요…\" 🫠\n\n📌 인프라·클라우드 개발자 저장 각!\n▶ 《IT 직군 생존일기》 Day 4 · 인프라개발자(CA/TA)편 (100초)\n\n#IT직군생존일기 #IT웹툰 #인프라개발자 #클라우드 #쿠버네티스 #GPU #서버 #아키텍처 #직장인공감 #IT직장인 #오피스코미디 #웹툰",
+    "localImages": [
+      "images/DhfiAXvhTFT_1.jpg"
+    ],
+    "localVideo": "videos/DhfiAXvhTFT.mp4",
+    "videoChecked": true,
+    "isVideo": true,
+    "driveImages": [
+      "https://lh3.googleusercontent.com/d/1JLa-lEmLpkbcAOOCsyHNK1lmgD0k5yz7=w1000"
+    ],
+    "driveVideo": "https://drive.google.com/file/d/1n269bKCcwOzAJTiVc-SatAcwtD24T-lf/preview"
   }
 ]
