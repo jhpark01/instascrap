@@ -23561,5 +23561,20 @@
       "https://lh3.googleusercontent.com/d/1XurgdWmSWmmCVI_TTx0493rhfXOm03KH=w1000"
     ],
     "driveVideo": "https://drive.google.com/file/d/1vG3mLk6rXgU4PvyWhe_VOBCfOm98dsIt/preview"
+  },
+  {
+    "shortcode": "DhnERvJx6Xu",
+    "kind": "reel",
+    "url": "https://www.instagram.com/reel/DhnERvJx6Xu/?fqnt=dGpyaWxiazJhZ3Zq",
+    "date": "2026년 12월 31일 오후 11:54",
+    "imgIndex": 1,
+    "memo": "#노래발성",
+    "user": "sajo4077@gmail.com",
+    "localImages": [],
+    "localVideo": "",
+    "videoChecked": true,
+    "retryNeeded": true,
+    "error": "HTTP 429",
+    "retryCount": 1
   }
 ]
